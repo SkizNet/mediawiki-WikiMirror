@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Ryan Schmidt"
+		]
+	},
+	"apihelp-query+redirects-param-mirror": "Help displayed in the API for the rdmirror parameter",
+	"apihelp-query+mirrorinfo-description": "Description of the action=query&meta=mirrorinfo API module.",
+	"apihelp-query+mirrorinfo-summary": "Summary for the action=query&meta=mirrorinfo API module.",
+	"apihelp-query+mirrorinfo-example": "Example description for the action=query&meta=mirrorinfo API module."
+}

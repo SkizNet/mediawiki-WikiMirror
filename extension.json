@@ -94,7 +94,8 @@
 	},
 	"MessagesDirs": {
 		"WikiMirror": [
-			"i18n"
+			"i18n",
+			"i18n/api"
 		]
 	},
 	"ExtensionMessagesFiles": {
