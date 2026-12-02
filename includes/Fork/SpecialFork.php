@@ -274,8 +274,8 @@ class SpecialFork extends UnlistedSpecialPage {
 
 		$fields[] = new OOUI\FieldLayout( new OOUI\ButtonInputWidget( [
 			'name' => 'wpFork',
-			'value' => $this->msg( 'fork' )->text(),
-			'label' => $this->msg( 'fork' )->text(),
+			'value' => $this->msg( 'wikimirror-fork' )->text(),
+			'label' => $this->msg( 'wikimirror-fork' )->text(),
 			'flags' => [ 'primary', 'progressive' ],
 			'type' => 'submit',
 		] ), [
@@ -284,7 +284,7 @@ class SpecialFork extends UnlistedSpecialPage {
 
 		$fieldset = new OOUI\FieldsetLayout( [
 			'id' => 'mw-fork-table',
-			'label' => $this->msg( 'fork' )->text(),
+			'label' => $this->msg( 'wikimirror-fork' )->text(),
 			'items' => $fields
 		] );
 
