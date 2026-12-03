@@ -149,7 +149,7 @@ namespace WikiMirror\Maintenance {
 				}
 
 				$this->outputChanneled( 'Finishing up...' );
-				$db->sourceFile(__DIR__ . '/sql/updateRemotePage.sql');
+				$db->sourceFile( __DIR__ . '/sql/updateRemotePage.sql' );
 			}
 
 			$this->outputChanneled( 'Complete!' );
