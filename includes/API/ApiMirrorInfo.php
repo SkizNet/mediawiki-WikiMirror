@@ -148,7 +148,8 @@ class ApiMirrorInfo extends ApiQueryBase {
 
 		foreach ( $progress as $namespace ) {
 			if ( !is_array( $namespace )
-				|| !isset( $namespace['chunks'], $namespace['total_chunks'] )
+				|| !isset( $namespace['chunks'] )
+				|| !isset( $namespace['total_chunks'] )
 				|| !is_array( $namespace['chunks'] )
 			) {
 				continue;
