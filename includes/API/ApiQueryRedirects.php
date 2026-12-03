@@ -31,6 +31,9 @@ class ApiQueryRedirects extends ApiQueryBacklinksprop {
 		$this->addMirroredRedirectInfo();
 	}
 
+	/**
+	 * @inheritDoc
+	 */
 	protected function setContinueEnumParameter( $paramName, $paramValue ) {
 		if ( substr_count( $paramValue, '|' ) === 1 ) {
 			// add mirror flag; this came from core code so it's always set to 0
