@@ -142,8 +142,8 @@ class SpecialMirror extends UnlistedSpecialPage {
 
 		$fields[] = new OOUI\FieldLayout( new OOUI\ButtonInputWidget( [
 			'name' => 'wpMirror',
-			'value' => $this->msg( 'mirror' )->text(),
-			'label' => $this->msg( 'mirror' )->text(),
+			'value' => $this->msg( 'wikimirror-mirror' )->text(),
+			'label' => $this->msg( 'wikimirror-mirror' )->text(),
 			'flags' => [ 'primary', 'progressive' ],
 			'type' => 'submit',
 		] ), [
@@ -152,7 +152,7 @@ class SpecialMirror extends UnlistedSpecialPage {
 
 		$fieldset = new OOUI\FieldsetLayout( [
 			'id' => 'mw-mirror-table',
-			'label' => $this->msg( 'mirror' )->text(),
+			'label' => $this->msg( 'wikimirror-mirror' )->text(),
 			'items' => $fields
 		] );
 
